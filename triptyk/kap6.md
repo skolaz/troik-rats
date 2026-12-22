@@ -30,16 +30,12 @@ Söndriga vapen kan hittas i rännstenen för några korvöre, medan mästerverk
 | Lans ^*# | 15 s | 50 s | 150 s | 1d6+1 |
 | Storsvärd *# / Mörbulta *# | 20 s | 65 s | 200 s | 1d8 |
 
-`^` Indikerar ett vapen som har längre avstånd än vanligt vapen.
+`^` Indikerar ett vapen som har längre avstånd än vanligt vapen. Dubbel skada mot fiender som rusar mot en.
 
 `*` Indikerar ett vapen som kräver minst två händer att använda.  
 
 `#` Indikerar ett vapen som ignorerar 1 poäng Skydd.
 
-#### Längre avstånd `^` (behöver bytas ut)
-Ett vapen med längre avstånd, som lans, långsvärd och spjut, gör att första attacken när två parter möts får användaren av det längre vapnet en vanlig attack men mot motståndaren måste undvika med en Talang. Den med kortare vapen får inte använda en stridstalang. Detta händer för att det längre vapnet når först och den andra får inte attackera när de själva inte når. Om två längre vapen möts är det vanliga stridsregler som sker.
-- Om längre vapnet lyckas med försvarsattack/attack har inte motståndaren kommit tillräckligt nära och längre vapnet behåller sin fördelsposition.
-- Om längre vapney misslyckas har situationen vänt och den med kortare vapen  får göra en attack nästa möjlighet. Den med längre vapen måste använda någon annan passande Talang (som inte är stridstalang) för att få rätt avstånd igen.
 
 ### Distansvapen
 
