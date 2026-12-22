@@ -4,7 +4,7 @@
 ### Kasta tärningar och prövningar
 Detta spelet använder endast två sexsidiga tärningar. Fler kan vara användbart men behövs inte.
 
-När en karaktär står inför en utmaning där hon ska pröva sin kropp, sina skills eller sitt minne kastar hon `2d6` (även skrivet `2t6`) och adderar sitt `Grundvärde + Talang Rank` för att se hur väl hon lyckas. Median-värdet blir oftast runt 7. 
+När en karaktär står inför en utmaning där hon ska pröva sin kropp, sina skills eller sitt minne kastar hon `2d6` (även skrivet `2t6`) och adderar sin `Talang Rank` för att se hur väl hon lyckas. Median-värdet blir oftast runt 7. 
 
 Om totalen är 6 eller under misslyckas karaktären med sin prövning och får ta konsekvenserna.
 Om totalen är mellan 7-9 är det en delvis framgång. Prövningen kommer med en kostnad, kompromiss, repressalie eller skada.
