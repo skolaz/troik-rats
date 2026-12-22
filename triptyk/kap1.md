@@ -11,6 +11,8 @@ Om totalen är mellan 7-9 är det en delvis framgång. Prövningen kommer med en
 Om totalen är 10 eller högre är det en full framgång, utan någon komplikation.
 Om totalen är 12 eller högre är den en kritisk framgång. Prövningen var perfekt och för med sig extra nytta eller fördel.
 
+Att få ett resultat med 1:or som par innebär en fummel. Prövningen gick åt skogen och för med sig de sämsta komplikationer.
+
 Om då karaktären har en **talang** för prövningen kan hon inte misslyckas. Totalen av 6 eller mindre räknas som delvis framgång, men med en större kostnad eller komplikation än vid 7-9 resultatet.
 
 ### Tävling
