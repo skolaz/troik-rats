@@ -22,7 +22,9 @@ Vill utövaren påverka flera mål behöver hon fördela skadan på så många m
 En trollformel är vanligtvis en prövning.
 
 `2d6 + Ordmagi Rank - Kraftcirkel 0-5 = Resultat`
+
 om  en vanlig talang eller stridstalang används i tolkning får den ranken också läggas till i summan:
+
 `2d6 + Ordmagi Rank + Talang Rank - Kraftcirkel 0-5 = Resultat`
 
 #### Misslyckas med ordmagi
