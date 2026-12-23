@@ -19,6 +19,9 @@ För att motståndaren inte ska bli för svår att vinna mot i tävlingar använ
 
 Spelkaraktärer kan inte ha en buffer.
 
+#### Motståndare prövningar
+Motståndare kan också stå inför prövningar och kan då göra samma som en spelkaraktär. TT används utan sina - eller + tillägg.
+
 ### Lista på motståndare
 
 | Nivå | Exempel                    | Kraft          | Special | Moral | Skada och TT |
