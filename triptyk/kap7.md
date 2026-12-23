@@ -1,28 +1,28 @@
 # Kapitel 7
 ## Strid och återhämtning
 ### Skada
-Vinnaren slår sin vapenskada (t.ex. 1d6 för ett svärd) och subtraherar skadan med motståndarens Kraft.
+Vinnaren i tävlingen slår sin vapenskada (t.ex. 1d6 för ett svärd) och subtraherar skadan med motståndarens Kraft.
 
 * Skydd: Motståndaren (eller spelkaraktären) drar av sitt skyddsvärde från skadan.
 
   * Lätt skydd: -1 skada.
   * Medel skydd: -2 skada och svårt att smyga.
-  * Tungt skydd: -3 skada och svårt att smyga, klättra och sänker Skill till hälften (avrundat uppåt) när tungt skydd används.
+  * Tungt skydd: -3 skada och svårt att smyga, klättra och sänker skill till hälften (avrundat uppåt) när tungt skydd används.
 
-* -3 till 0 Kropp / Kraft: Karaktären faller samman, medvetslös och förblödande. Om ingen stabiliserar dina sår dör hon inom kort (spelledaren avgör hur många minuter du har kvar).
+* -3 till 0 Kropp / Kraft: Karaktären faller samman, medvetslös och förblödande. Om ingen stabiliserar såret dör hon inom kort (spelledaren avgör hur många minuter hon har kvar).
 
-* -3 till 0 Minne / Moral: Psyket brister. Drabbas av total panik, katatoni eller flyr hals över huvud. Karaktären är ospelbar och i händerna på ödet tills du återfått minst upp till 1 Minne.
+* -3 till 0 Minne / Moral: Psyket brister. Drabbas av total panik, katatoni eller flyr hals över huvud. Karaktären är ospelbar och i händerna på ödet tills hon återfått minst upp till 1 Minne.
 
-> När spelkaraktären når 0 i antingen Kropp eller Minne kan de få utföra "Några Sista Ord". Vilket är en sista gärning. Kanske användandet av ett annat Grundvärde kan rädda skinnet?
+> När spelkaraktären når 0 i antingen kropp eller minne kan de få utföra "Några Sista Ord". Vilket är en sista gärning. Kanske användandet av ett annat grundvärde kan rädda skinnet?
 
-* -4 och < Kropp / Kraft / Minne / Moral: Du dör på fläcken. Ingen återvändo.
+* -4 och lägre Kropp / Kraft / Minne / Moral: Du dör på fläcken. Ingen återvändo.
 ### Initiativ
 
 En runda är 10 till 30 sekunder och man agerar gruppvis. Först den ena gruppen och sedan den andra. För att ta reda på vilka som börjar utser man den med högst Skill (Special för motståndare) i grupperna att göra tävling mot varandra. Vinnarens grupp börjar och de själva bestämmer sin turordningen. Sedan går turen över till nästa grupp, och sedan tillbaka. Ordningen fortsätter så tills situationen inte kräver en turordning. Talanger för initiativ går att använda om det passar för stunden.
 
 ### Jakt
 
-När någon jagar eller blir jagad blir det flera tävlingar i följd. Olika Grundvärden används beroende på situationen. Den bästa i gruppen slår för hela gruppen. Tänk efter vilken grupp som skulle ha överläge och ge dem +2 i sin summa. Grupperna slår sedan `2d6` + Grundvärde + Talang Rank och den med sin överläge bonus lägger till det. Den som vinner behåller överläget. Första till 3 vinster kommer antingen undan eller ifatt de jagade.
+När någon jagar eller blir jagad blir det flera tävlingar i följd. Olika grundvärden används beroende på situationen. Den bästa i gruppen slår för hela gruppen. Tänk efter vilken grupp som skulle ha överläge och ge dem +2 i sin summa. Grupperna slår sedan `2d6 + Grundvärde + Talang Rank` och den grupp med överläge bonus lägger till det. Den som vinner behåller överläget. Första till 3 vinster kommer antingen undan eller ifatt de jagade.
 
 ### Återhämtning
 
