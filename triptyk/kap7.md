@@ -1,7 +1,9 @@
 # Kapitel 7
 ## Strid och återhämtning
 ### Skada
-Vinnaren i tävlingen slår sin vapenskada (t.ex. 1d6 för ett svärd) och subtraherar skadan med motståndarens Kraft.
+En karaktär och motståndare kan ta skada på två sätt. Det första är fysiskt och det påverkar karaktärens grundvärde kropp, och motståndarens grundvärde kraft. Det andra är mentalt och det påverkar karaktärens minne, och motståndarens moral.
+
+Oftast sker skador när två parter möter varandra eller när en karaktär misslyckas med sin prövning. Vinnaren av en fysisk tävling slår sin vapenskada (t.ex. 1d6 för ett svärd) och subtraherar motståndarens kraft med resultatet och vice versa. Bär motståndaren skydd så dras det värdet av på skadan.
 
 * Skydd: Motståndaren (eller spelkaraktären) drar av sitt skyddsvärde från skadan.
 
