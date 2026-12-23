@@ -14,8 +14,8 @@ Motståndare skalar i styrka med sin tävlings-tärning (TT). Utifrån den ser m
 
 Kraft, special och moral som står angivet är en rekommendation. Vill man slumpa fram själv slår man TT för varje grundvärde. Motståndare har inte talanger på samma sätt som spelkaraktärer. 
 
-För att motståndaren inte ska bli för svår att vinna mot i tävlingar använder de en buffer. När en tävling i närstrid händer adderas `Grundvärde Kraft + Närstridstalang Rank (oftast 0) + TT`; detta gör att när man möter en nivå 5 Drake så skulle den teoretiskt sätt ha `Kraft 16 + Klösa 1 + TT 2d6+4` vilket gör den i princip ostoppbar. Istället används en buffer när ett grundvärde går över 10. Allt över grundvärdet 10 tar första skadan och räknas inte med i tävlingen. Alltså ser den ut så här:
-`Kraft 10  + Klösa 1 + TT 2d6+4` vilket i värsta fall kan bli 27 och i bästa fall 17. Med resultatet 17 blir det även dubbla 1:or vilket blir en fummel.
+För att motståndaren inte ska bli för svår att vinna mot i tävlingar använder de en buffer. När en tävling i närstrid händer adderas `Grundvärde Kraft + Närstridstalang Rank (oftast 0) + TT`; detta gör att när man möter en nivå 5 Drake så skulle den teoretiskt sätt ha `Kraft 16 + Klösa 1 + TT 2d6 + 4` vilket gör den i princip ostoppbar. Istället används en buffer när ett grundvärde går över 10. Allt över grundvärdet 10 tar första skadan och räknas inte med i tävlingen. Alltså ser den ut så här:
+`Kraft 10  + Klösa 1 + TT 2d6 + 4` vilket i värsta fall (för spelaren) kan bli 27 och i bästa fall 17. Med resultatet 17 blir det även dubbla 1:or vilket blir en fummel.
 
 Spelkaraktärer kan inte ha en buffer.
 
@@ -23,18 +23,18 @@ Spelkaraktärer kan inte ha en buffer.
 
 | Nivå | Exempel                    | Kraft          | Special | Moral | Skada och TT |
 | --: | :------------------------- |:---------------:| ------- | ----- | -----   |
-| 0.5 | Råtta, Vätte, Kobold       | 3               | 2       | 2     | `1d6-2` |
+| 0.5 | Råtta, Vätte, Kobold       | 3               | 2       | 2     | `1d6 - 2` |
 |   1 | Ork, Människa, Varg        | 4               | 3       | 5     | `1d6`   |
-|   2 | Elitsoldat, Björn          | 7               | 5       | 6     | `1d6+1` |
-|   3 | Ogre, Riddare, Ond Magiker | 10              | 8       | 9     | `1d6+2` |
-|   4 | Jätte, Ung drake           | 10 (4 buffer)   | 9      | 10     | `2d6+2` |
-|  5+ | Boss, Drake, Demon; naturkatastrof | 10 (6 buffer)| 10 | 10    | `2d6+4` |
+|   2 | Elitsoldat, Björn          | 7               | 5       | 6     | `1d6 + 1` |
+|   3 | Ogre, Riddare, Ond Magiker | 10              | 8       | 9     | `1d6 + 2` |
+|   4 | Jätte, Ung drake           | 10 (4 buffer)   | 9      | 10     | `2d6 + 2` |
+|  5+ | Boss, Drake, Demon; naturkatastrof | 10 (6 buffer)| 10 | 10    | `2d6 + 4` |
 
 ### Motståndare talanger
 För att en motståndare ska få en rank i någon talang behöver de byta ut ett poäng av sina grundvärden. Blir det en närstridstalang tas ett poäng från kraft, distans- kunskap- och magitalanger tas från special. Men vill man kan man låta motståndare vara talanglösa.
 #### Monster
 * Stridstalang som har med deras utseende och fysik att göra.
-* Talang som har med deras sätt att födosöka och överleva.
+* Talang som har med deras sätt att födosöka och överleva att göra.
 #### Magiska motståndare
 * Ordmagi.
 * Speciella talanger och kunskaper.
