@@ -1,7 +1,7 @@
 # Kapitel 6
 ## Pengar och utrustning
 
-Pengar räknas med silvermynt, eller kronor. I en fantasyvärld är silvermynt 1,25% av en svensk krona. En öl kostar idag 80 svenska kronor och en fantasy-öl kostar 1 silvermynt.
+Pengar räknas med silvermynt. I en fantasyvärld är ett silvermynt 1,25% av en svensk krona. En öl kostar idag 80 svenska kronor och en fantasy-öl kostar 1 silvermynt.
 
 En yxa och hammare kostar i en fantasyvärld 12 silvermynt och 960 svenska kronor med kursen 1,25%.
 
@@ -113,4 +113,3 @@ Pris per styck om inget annat anges. Är det väldigt små föremål väger de i
 | Stålspegel | 15 s | Fiskenät | 6 s |
 | Horn | 1 s | Spade | 5 s |
 | Krita | 1 s | Stor säck | 3 s |
-| Horn | 3 s | Spade | 5 s |
